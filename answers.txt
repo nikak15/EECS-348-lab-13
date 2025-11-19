@@ -1,0 +1,21 @@
+1. there is a fault in the for loop. The fault is that it sets i=1 instead of 0. 
+
+2. The fault will always execute if the attendence_records.size is 10 like it should be.  
+The only way it does not is if there is only 0 or 1 values.
+
+3. {1, 1, 1, 1, 1, 0, 1, 1, 1, 0} 
+the code runs but skips the first number
+expected: Student passes 
+actual: Student passes  
+
+4. {0, 1, 1, 1, 1, 1, 1, 1, 1, 1}
+it skips the first 0, but the student still passes the lecture regardless if the 0 is counted or not, this is an error but not failure
+expected: student passes
+actual: student passes
+
+
+5. {0, 1, 1, 1, 1, 0, 1, 1, 1, 0}
+it skips the first 0, but the student passes because it only counts 2 0's instead of all 3, leading to an failure
+expected: student fails
+actual: student passes
+
